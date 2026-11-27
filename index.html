@@ -8,3 +8,470 @@
 
 <style>
 :root {
+    --navy: #14283f;
+    --teal: #087f8c;
+    --light: #f3f7fa;
+    --text: #334155;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+nav {
+    background: var(--navy);
+    padding: 18px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #65d8dc;
+}
+
+header {
+    background: linear-gradient(135deg, #14283f, #087f8c);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+header h1 {
+    font-size: clamp(32px, 6vw, 52px);
+    margin: 0 0 15px;
+}
+
+header h2 {
+    font-size: 20px;
+    font-weight: normal;
+    color: #d7f4f5;
+}
+
+header p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    background: white;
+    color: var(--navy);
+    text-decoration: none;
+    border-radius: 7px;
+    margin: 8px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #d7f4f5;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    padding: 35px 0;
+}
+
+section h2 {
+    color: var(--navy);
+    font-size: 28px;
+    border-bottom: 3px solid var(--teal);
+    padding-bottom: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(260px, 100%), 1fr)
+    );
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px #14283f12;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    color: var(--teal);
+    margin-top: 0;
+}
+
+.tag {
+    display: inline-block;
+    background: #e1f2f3;
+    color: #075b65;
+    padding: 7px 13px;
+    border-radius: 20px;
+    margin: 5px;
+    font-size: 14px;
+}
+
+.status {
+    display: inline-block;
+    background: #fff1d6;
+    color: #805500;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+a {
+    color: var(--teal);
+}
+
+a:focus-visible {
+    outline: 3px solid #e6a23c;
+    outline-offset: 4px;
+}
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .card {
+        transition: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Portfolio</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <h1>Sviatlana Likhachova</h1>
+
+    <h2>
+        Business Operations | Quality Assurance |
+        Project Coordination
+    </h2>
+
+    <p>
+        Connecting business management, analytical thinking,
+        quality assurance and technology.
+    </p>
+
+    <p>Seville, Spain | Multilingual Professional</p>
+
+    <a class="button" href="#projects">
+        Explore My Portfolio
+    </a>
+
+    <a class="button" href="#contact">
+        Get in Touch
+    </a>
+</header>
+
+<main>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a multilingual professional with extensive
+        experience in hospitality management, business
+        operations, customer experience, team coordination
+        and quality management.
+    </p>
+
+    <p>
+        My educational background combines English
+        Linguistics, Innovation Management and Software
+        Testing. I am particularly interested in business
+        process improvement, project coordination,
+        software quality assurance and artificial
+        intelligence evaluation.
+    </p>
+
+    <p>
+        My professional approach is based on analytical
+        and critical thinking, attention to detail,
+        effective communication, continuous learning
+        and practical problem-solving.
+    </p>
+</section>
+
+<section id="experience">
+    <h2>Professional Experience</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>Hospitality Management</h3>
+            <p>
+                Front office management, reservations,
+                customer experience, team leadership,
+                operational reporting and issue resolution.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Business Operations</h3>
+            <p>
+                Operational coordination, documentation,
+                administrative support, logistics and
+                communication between departments.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>Quality Management</h3>
+            <p>
+                ISO 9001 quality standards, internal
+                and external auditor training, service
+                quality monitoring and process improvement.
+            </p>
+        </article>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Professional & Technical Skills</h2>
+
+    <h3>Management & Business</h3>
+
+    <span class="tag">Business Operations</span>
+    <span class="tag">Team Leadership</span>
+    <span class="tag">Process Improvement</span>
+    <span class="tag">Customer Experience</span>
+    <span class="tag">Analytical Thinking</span>
+    <span class="tag">Problem Solving</span>
+    <span class="tag">ISO 9001</span>
+    <span class="tag">Reporting</span>
+
+    <h3>Software Testing — Training & Practice</h3>
+
+    <span class="tag">Java</span>
+    <span class="tag">Selenium WebDriver</span>
+    <span class="tag">XPath</span>
+    <span class="tag">SQL</span>
+    <span class="tag">Jira</span>
+    <span class="tag">Test Cases</span>
+    <span class="tag">Bug Reporting</span>
+    <span class="tag">Functional Testing</span>
+
+    <h3>Languages & Linguistics</h3>
+
+    <span class="tag">Native Russian</span>
+    <span class="tag">English</span>
+    <span class="tag">Spanish</span>
+    <span class="tag">Linguistic Analysis</span>
+    <span class="tag">Critical Thinking</span>
+
+</section>
+
+<section id="projects">
+    <h2>Portfolio Projects</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>Java & Software Testing</h3>
+
+            <p>
+                Educational repositories created during
+                my software testing studies in 2023.
+            </p>
+
+            <a href="https://github.com/likesvetlanalikes?tab=repositories">
+                Browse GitHub repositories
+            </a>
+        </article>
+
+        <article class="card">
+            <span class="status">Planned project</span>
+
+            <h3>AI Response Quality Evaluation</h3>
+
+            <p>
+                Independent study of AI-generated responses,
+                focusing on factual accuracy, linguistic
+                quality, reasoning and instruction following.
+            </p>
+        </article>
+
+        <article class="card">
+            <span class="status">Planned project</span>
+
+            <h3>Project Management Case Study</h3>
+
+            <p>
+                Project planning, objectives, milestones,
+                risk assessment, resource allocation
+                and performance indicators.
+            </p>
+        </article>
+
+        <article class="card">
+            <span class="status">Planned project</span>
+
+            <h3>Business Process Optimization</h3>
+
+            <p>
+                Analysis of operational processes,
+                identification of inefficiencies and
+                development of improvement recommendations.
+            </p>
+        </article>
+
+        <article class="card">
+            <span class="status">Planned project</span>
+
+            <h3>Linguistic Quality Analysis</h3>
+
+            <p>
+                Evaluation of grammatical, semantic
+                and stylistic accuracy in Russian
+                and English texts.
+            </p>
+        </article>
+
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education & Professional Training</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>English Linguistics</h3>
+            <p>Minsk State Linguistic University</p>
+        </article>
+
+        <article class="card">
+            <h3>Innovation Management</h3>
+            <p>Belarusian National Technical University</p>
+        </article>
+
+        <article class="card">
+            <h3>Software Testing (QA)</h3>
+            <p>Computer Academy STEP</p>
+            <p>2022–2023 | Final grade: 8/10</p>
+        </article>
+
+        <article class="card">
+            <h3>ISO 9001 Quality Auditing</h3>
+            <p>Internal and external auditor training</p>
+        </article>
+
+        <article class="card">
+            <h3>Administrative Support Services</h3>
+            <p>Professional training in Andalusia, Spain</p>
+        </article>
+
+    </div>
+</section>
+
+<section id="languages">
+    <h2>Languages</h2>
+
+    <div class="grid">
+
+        <article class="card">
+            <h3>Russian</h3>
+            <p>Native</p>
+        </article>
+
+        <article class="card">
+            <h3>English</h3>
+            <p>Upper-intermediate</p>
+        </article>
+
+        <article class="card">
+            <h3>Spanish</h3>
+            <p>Intermediate</p>
+        </article>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <p>
+        Open to professional opportunities in business
+        operations, project coordination, quality
+        assurance and AI evaluation.
+    </p>
+
+    <p>
+        Based in Seville, Spain. Interested in remote
+        and international opportunities.
+    </p>
+
+    <p>
+        <a href="https://www.linkedin.com/in/sviatlana-likhachova-065b3a16a/">
+            LinkedIn Profile
+        </a>
+    </p>
+
+    <p>
+        <a href="https://github.com/likesvetlanalikes">
+            GitHub Profile
+        </a>
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p>
+        © 2026 Sviatlana Likhachova |
+        Professional Portfolio
+    </p>
+</footer>
+
+</body>
+</html>
